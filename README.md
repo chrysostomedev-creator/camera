@@ -252,9 +252,7 @@ users/             → Admins de la plateforme
 
 ### 1. Cloner & installer le frontend
 
-```bash
-git clone https://github.com/ton-org/camadmin-ci.git
-cd camadmin-ci
+
 
 # Installer les dépendances Next.js
 
@@ -267,17 +265,6 @@ npm install
 cp .env.example .env.local
 ```
 
-```env
-# .env.local
-NEXT_PUBLIC_FIREBASE_API_KEY=...
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=...
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=...
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=...
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=...
-NEXT_PUBLIC_FIREBASE_APP_ID=...
-
-NEXT_PUBLIC_API_URL=http://localhost:8000/api
-```
 
 ### 3. Lancer le frontend
 
@@ -496,6 +483,8 @@ MIT — Projet développé dans le contexte ivoirien.
 ---
 
 > *"Sécuriser chaque maison, une caméra à la fois."* 🇨🇮
-#   c a m e r a  
- #   c a m e r a  
+#   c a m e r a 
+ 
+ #   c a m e r a 
+ 
  

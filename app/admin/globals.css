@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
+
+:root {
+  --color-primary: #0B1F3A;
+  --color-primary-alt: #1E3A8A;
+  --color-accent-1: #FF8A7A;
+  --color-accent-2: #7C3AED;
+  --color-bg: #F5F7FA;
+  --color-card: #FFFFFF;
+  --color-text: #1F2937;
+  --color-text-secondary: #64748B;
+  --color-online: #0EA5E9;
+  --color-offline: #FF6B6B;
+  --color-danger: #DC2626;
+}
+
+/* Typographie */
+html, body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* petites utilitaires pour la charte */
+.brand-bg { background-color: var(--color-primary); }
+.brand-alt { background-color: var(--color-primary-alt); }
