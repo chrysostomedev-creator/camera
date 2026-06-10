@@ -497,4 +497,5 @@ MIT — Projet développé dans le contexte ivoirien.
 
 > *"Sécuriser chaque maison, une caméra à la fois."* 🇨🇮
 #   c a m e r a  
+ #   c a m e r a  
  
